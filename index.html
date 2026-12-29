@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clustergy Power Integrators Limited — Nigeria's Off-Grid Power Infrastructure Company</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #05111F;
+  --ink2: #0A1E36;
+  --teal: #0C7A62;
+  --teal-lt: #14A882;
+  --teal-xlt: #1FC99C;
+  --amber: #C47B0C;
+  --amber-lt: #F0A020;
+  --silver: rgba(255,255,255,0.06);
+  --silver2: rgba(255,255,255,0.11);
+  --text: #D8E6F4;
+  --muted: #7A9BB8;
+  --dot: rgba(255,255,255,0.035);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--ink);
+  color: var(--text);
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: radial-gradient(circle, var(--dot) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+* { position: relative; z-index: 1; }
+
+/* ── SECTION LABELS ── */
+.section-label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--teal-lt);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+.section-label::after {
+  content: '';
+  display: block;
+  height: 1px;
+  width: 48px;
+  background: var(--teal-lt);
+  opacity: 0.5;
+}
+
+/* ── TYPOGRAPHY ── */
+h1, h2, h3 { font-family: 'DM Serif Display', serif; }
+
+/* ── NAV ── */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 68px;
+  background: #ffffff;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--silver2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 48px;
+  z-index: 1000;
+}
+
+.nav-logo { line-height: 1.2; }
+.nav-logo-name {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  color:  rgba(255,255,255,0.65);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  display: block;
+}
+.nav-logo-sub {
+  font-family: 'Outfit', sans-serif;
+  font-size: 9px;
+  color: rgba(255,255,255,0.65);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  display: block;
+}
+
+.nav-badge {
+  font-family: 'Outfit', sans-serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--amber-lt);
+  border: 1px solid rgba(192,123,12,0.35);
+  background: rgba(192,123,12,0.06);
+  padding: 7px 16px;
+  border-radius: 100px;
+}
+
+/* ── HERO ── */
+#hero {
+  padding: 140px 48px 80px;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 64px;
+  align-items: start;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.hero-left { animation: fadeUp 0.65s ease both; }
+
+.hero-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.hero-eyebrow-line {
+  width: 36px;
+  height: 2px;
+  background: var(--teal-lt);
+  flex-shrink: 0;
+}
+.hero-eyebrow-text {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--teal-lt);
+  font-weight: 600;
+}
+
+h1.hero-h1 {
+  font-size: clamp(46px, 5.2vw, 74px);
+  line-height: 1.0;
+  color: #fff;
+  margin-bottom: 36px;
+}
+h1.hero-h1 em {
+  font-style: italic;
+  color: var(--teal-xlt);
+}
+h1.hero-h1 .hi {
+  color: var(--amber-lt);
+  font-style: normal;
+}
+
+.hero-about {
+  border-left: 2px solid var(--teal);
+  padding-left: 20px;
+  margin-bottom: 36px;
+}
+.hero-about p {
+  font-size: 14.5px;
+  color: var(--text);
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+.hero-about p:last-child { margin-bottom: 0; }
+
+.stats-row {
+  display: flex;
+  border: 1px solid var(--silver2);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 28px;
+}
+.stat-tile {
+  flex: 1;
+  padding: 18px 20px;
+  border-right: 1px solid var(--silver2);
+}
+.stat-tile:last-child { border-right: none; }
+.stat-value {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 26px;
+  color: #fff;
+  line-height: 1.1;
+}
+.stat-value .stat-unit {
+  font-size: 15px;
+  color: var(--teal-lt);
+  font-weight: 600;
+}
+.stat-label {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  margin-top: 4px;
+  line-height: 1.3;
+}
+
+.trust-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+}
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--text);
+}
+.trust-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--teal-lt);
+  flex-shrink: 0;
+}
+
+/* ── FORM PANEL ── */
+.hero-right {
+  position: sticky;
+  top: 80px;
+  animation: fadeUp 0.65s ease 0.15s both;
+}
+
+.form-panel {
+  background: var(--ink2);
+  border: 1px solid var(--silver2);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.form-header {
+  background: var(--teal);
+  padding: 28px 32px;
+}
+.form-tag {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: rgba(255,255,255,0.65);
+  display: block;
+  margin-bottom: 6px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+}
+.form-header h2 {
+  font-size: 25px;
+  color: #fff;
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+.form-header p {
+  font-size: 13px;
+  color: rgba(255,255,255,0.78);
+  line-height: 1.6;
+}
+
+.form-body {
+  padding: 26px 32px;
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.field-full { margin-bottom: 14px; }
+
+.field-group { display: flex; flex-direction: column; gap: 5px; }
+.field-label {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-family: 'Outfit', sans-serif;
+}
+.field-label .req { color: var(--teal-xlt); margin-left: 2px; }
+
+input[type="text"],
+input[type="tel"],
+select {
+  background: rgba(5,17,31,0.7);
+  border: 1px solid var(--silver2);
+  border-radius: 3px;
+  padding: 11px 14px;
+  font-size: 14px;
+  font-family: 'Outfit', sans-serif;
+  color: var(--text);
+  outline: none;
+  width: 100%;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  -webkit-appearance: none;
+  appearance: none;
+}
+input[type="text"]:focus,
+input[type="tel"]:focus,
+select:focus {
+  border-color: var(--teal-lt);
+  box-shadow: 0 0 0 3px rgba(12,122,98,0.18);
+}
+input[type="text"].error,
+input[type="tel"].error,
+select.error {
+  border-color: #E05252;
+}
+
+select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%237A9BB8' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+  cursor: pointer;
+}
+select option { background: var(--ink2); color: var(--text); }
+
+.submit-btn {
+  width: 100%;
+  background: var(--teal);
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 15px 24px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+  margin-bottom: 16px;
+}
+.submit-btn:hover { background: var(--teal-lt); }
+.submit-btn:hover .btn-arrow { transform: translateX(3px); }
+.btn-arrow { transition: transform 0.2s; }
+
+.privacy-note {
+  font-size: 11px;
+  color: rgba(122,155,184,0.55);
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* ── SUCCESS STATE ── */
+.success-state {
+  display: none;
+  padding: 48px 32px;
+  text-align: center;
+}
+.success-ring {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  border: 2px solid var(--teal-lt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+.success-state h3 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 24px;
+  color: #fff;
+  margin-bottom: 12px;
+}
+.success-state p {
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ── BAND ── */
+.band {
+  background: rgba(10,30,54,0.38);
+  border-top: 1px solid var(--silver2);
+  border-bottom: 1px solid var(--silver2);
+}
+.band-alt {
+  border-top: 1px solid var(--silver2);
+  border-bottom: 1px solid var(--silver2);
+}
+.section-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 80px 48px;
+}
+
+/* ── HOW IT WORKS ── */
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  position: relative;
+  margin-top: 48px;
+}
+.steps-grid::before {
+  content: '';
+  position: absolute;
+  top: 27px;
+  left: 27px;
+  right: 27px;
+  height: 1px;
+  background: linear-gradient(90deg, var(--teal), rgba(12,122,98,0.15));
+  z-index: 0;
+}
+
+.step {
+  padding: 0 20px 0 0;
+  position: relative;
+  z-index: 1;
+}
+.step-number {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: 1px solid var(--teal);
+  background: var(--ink2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 17px;
+  color: var(--teal-lt);
+  margin-bottom: 20px;
+  z-index: 1;
+  position: relative;
+}
+.step-heading {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 13.5px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.step-body {
+  font-size: 12.5px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ── WHY CLUSTERGY ── */
+.why-band {
+  background: rgba(255,255,255,0.015);
+  border-top: 1px solid var(--silver2);
+  border-bottom: 1px solid var(--silver2);
+}
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--silver);
+  border: 1px solid var(--silver);
+  margin-top: 48px;
+}
+.card {
+  padding: 30px 28px;
+  background: rgba(10,30,54,0.2);
+  transition: background 0.2s, border-color 0.2s;
+  border: 1px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+.card:hover {
+  background: rgba(10,30,54,0.5);
+  border-color: var(--silver2);
+  z-index: 2;
+}
+.card-num {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  font-size: 40px;
+  color: rgba(12,122,98,0.32);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+.card-heading {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 15.5px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+.card-body {
+  font-size: 13.5px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+/* ── SECTORS ── */
+.sectors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--silver);
+  border: 1px solid var(--silver);
+  margin-top: 48px;
+}
+.sector-card {
+  padding: 30px 28px;
+  background: var(--ink2);
+  transition: background 0.2s;
+  border: 1px solid transparent;
+}
+.sector-card:hover {
+  background: rgba(10,30,54,0.7);
+  border-color: var(--silver2);
+  z-index: 2;
+}
+.sector-icon {
+  margin-bottom: 16px;
+}
+.sector-heading {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  color: #fff;
+  margin-bottom: 8px;
+}
+.sector-body {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ── CLUSTER ── */
+.cluster-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+  margin-top: 0;
+}
+.cluster-left h2 { font-size: clamp(28px, 3vw, 40px); color: #fff; margin-bottom: 24px; line-height: 1.2; }
+.cluster-left p { font-size: 14.5px; color: var(--text); line-height: 1.75; margin-bottom: 18px; }
+
+.spec-list { display: flex; flex-direction: column; gap: 0; margin-top: 8px; }
+.spec-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--silver);
+}
+.spec-item:first-child { border-top: 1px solid var(--silver); }
+.spec-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--teal-lt);
+  flex-shrink: 0;
+  margin-top: 7px;
+}
+.spec-content {}
+.spec-name {
+  font-weight: 700;
+  font-size: 14px;
+  color: #fff;
+  display: block;
+  margin-bottom: 3px;
+}
+.spec-body { font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+
+/* ── PPA TABLE ── */
+.ppa-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 48px;
+}
+.ppa-table th {
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 14px 20px;
+  text-align: left;
+  border-bottom: 1px solid var(--silver2);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+}
+.ppa-table th:first-child { color: var(--muted); }
+.ppa-table th:not(:first-child) { color: var(--teal-lt); }
+.ppa-table td {
+  padding: 18px 20px;
+  font-size: 13.5px;
+  border-bottom: 1px solid var(--silver);
+  vertical-align: top;
+  line-height: 1.6;
+}
+.ppa-table td:first-child {
+  color: #fff;
+  font-weight: 600;
+  white-space: nowrap;
+  width: 220px;
+}
+.ppa-table td:not(:first-child) { color: var(--muted); }
+.ppa-table tr:nth-child(odd) td { background: rgba(5,17,31,0.22); }
+
+/* ── BOTTOM CTA ── */
+.bottom-cta {
+  text-align: center;
+  padding: 100px 48px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+.bottom-cta h2 {
+  font-size: 48px;
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  max-width: 580px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.bottom-cta p {
+  font-size: 15px;
+  color: var(--muted);
+  max-width: 480px;
+  margin: 0 auto 36px;
+  line-height: 1.7;
+}
+.cta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--teal);
+  color: #fff;
+  text-decoration: none;
+  padding: 16px 32px;
+  border-radius: 3px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background 0.2s;
+}
+.cta-btn:hover { background: var(--teal-lt); }
+.cta-btn:hover .btn-arrow { transform: translateX(3px); }
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid var(--silver2);
+  padding: 40px 48px;
+  background: var(--ink2);
+}
+.footer-inner {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  flex-direction: column;
+  text-align: center;
+}
+.footer-left .co-name {
+  font-weight: 700;
+  color: #fff;
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+.footer-left p { font-size: 12px; color: var(--muted); line-height: 1.7; }
+.footer-centre { font-size: 12px; color: var(--muted); line-height: 1.8; text-align: center; }
+.footer-right { font-size: 12px; text-align: center; }
+.footer-right a {
+  display: block;
+  color: var(--teal-lt);
+  text-decoration: none;
+  margin-bottom: 4px;
+  transition: color 0.2s;
+}
+.footer-right a:hover { color: var(--teal-xlt); }
+
+/* ── CONTACT INFO SECTION ── */
+.contact-info-section {
+  background: #1B4A6E;
+  padding: 60px 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact-info-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 22px;
+  color: #F5E6C8;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 600;
+}
+.contact-item a {
+  color: #F5E6C8;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.contact-item a:hover {
+  color: #ffffff;
+}
+.contact-icon {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.contact-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* ── ANIMATIONS ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  nav { padding: 20px; }
+  .nav-badge { display: none; }
+
+  #hero {
+    grid-template-columns: 1fr;
+    padding: 90px 20px 52px;
+  }
+  .hero-right { position: static; }
+
+  .field-row { grid-template-columns: 1fr; }
+
+  .section-inner { padding: 60px 20px; }
+
+  .steps-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .steps-grid::before { display: none; }
+  .step { padding: 0; }
+
+  .cards-grid,
+  .sectors-grid { grid-template-columns: 1fr; }
+
+  .cluster-grid { grid-template-columns: 1fr; gap: 36px; }
+
+  .stats-row { flex-wrap: wrap; }
+  .stat-tile { min-width: calc(50% - 1px); }
+
+  .ppa-table td:first-child { white-space: normal; width: auto; }
+  .ppa-table { display: block; overflow-x: auto; }
+
+  .bottom-cta { padding: 60px 20px; }
+  .bottom-cta h2 { font-size: 36px; }
+
+  footer { padding: 40px 20px; }
+  .footer-inner { flex-direction: column; align-items: center; text-align: center; }
+  .footer-right { text-align: center; }
+  .footer-right a { display: inline; margin: 0 8px; }
+
+  .contact-info-section { padding: 40px 20px; }
+  .contact-item { font-size: 18px; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<<nav>
+  <div class="nav-logo">
+    <img src="https://lh3.googleusercontent.com/d/1IQWBJGHLT-7UY4JL5ktgWzUoc-KZSy7z" alt="Clustergy Power Integrators Limited" style="height: 50px; width: auto; display: block;">
+  </div>
+  <div class="nav-badge">Now Accepting Site Registrations</div>
+</nav>
+
+<!-- HERO -->
+<section id="hero-section" style="padding-top:0;">
+  <div id="hero">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <div class="hero-eyebrow-line"></div>
+        <span class="hero-eyebrow-text">Nigeria's Off-Grid Power Infrastructure Company</span>
+      </div>
+
+      <h1 class="hero-h1">
+        Clean Power.<br>
+        <em>Zero Capital.</em><br>
+        <span class="hi">24/7.</span>
+      </h1>
+
+      <div class="hero-about">
+        <p><strong>Clustergy Power Integrators Limited</strong> is a premier provider of autonomous energy infrastructure. We specialise in the design, construction, integration, ownership, and management of off-grid power clusters that deliver clean, reliable, and competitively priced electricity under long-term Power Purchase Agreements to residential developments, industrial sites, and remote operations, with <strong>no upfront capital required from clients</strong>.</p>
+        <p>Clustergy replaces the costly and inefficient practice of businesses running their own captive power systems. Instead of managing diesel procurement, maintenance, and breakdowns, clients access professional, fully managed power solutions through a <strong>simple monthly energy subscription</strong>, with Clustergy assuming full responsibility as their long-term power provider.</p>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-tile">
+          <div class="stat-value">₦0</div>
+          <div class="stat-label">Upfront capital required</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-value">30–45<span class="stat-unit">%</span></div>
+          <div class="stat-label">Energy cost reduction</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-value">24/7</div>
+          <div class="stat-label">Power availability</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-value">20<span class="stat-unit">yr</span></div>
+          <div class="stat-label">PPA tenure, price-capped</div>
+        </div>
+      </div>
+
+      <div class="trust-row">
+        <div class="trust-item"><div class="trust-dot"></div> NERC regulated supplier</div>
+        <div class="trust-item"><div class="trust-dot"></div> Incorporated under CAMA 2020</div>
+        <div class="trust-item"><div class="trust-dot"></div> LNG-fired cluster technology</div>
+        <div class="trust-item"><div class="trust-dot"></div> Real-time SCADA monitoring</div>
+      </div>
+    </div>
+
+    <!-- FORM PANEL -->
+    <div class="hero-right" id="register">
+      <div class="form-panel">
+        <div class="form-header">
+          <span class="form-tag">Free Site Assessment</span>
+          <h2>Register Your Site</h2>
+          <p>We are currently assessing sites for our first cluster deployments in Nigeria. Register your site for a free power assessment and we will contact you to discuss whether your estate or facility qualifies. Our team will respond within 48 hours.</p>
+        </div>
+        <div class="form-body" id="form-body">
+          <form id="reg-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <!-- Web3Forms Access Key -->
+            <input type="hidden" name="access_key" value="8e8cb6b3-b75f-4599-a789-b048b18957de">
+            <!-- Subject -->
+            <input type="hidden" name="subject" value="New Power Inquiry">
+            <!-- Anti Spam -->
+            <input type="checkbox" name="botcheck" style="display: none;">
+
+            <div class="field-row">
+              <div class="field-group">
+                <label class="field-label" for="f-name">Full Name<span class="req">*</span></label>
+                <input type="text" id="f-name" name="name" required autocomplete="name" placeholder="Your full name">
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="f-company">Company / Estate Name<span class="req">*</span></label>
+                <input type="text" id="f-company" name="company" required placeholder="Company or estate name">
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field-group">
+                <label class="field-label" for="f-location">Site Location / Address<span class="req">*</span></label>
+                <input type="text" id="f-location" name="location" required placeholder="Street address">
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="f-town">Town / City<span class="req">*</span></label>
+                <input type="text" id="f-town" name="city" required placeholder="Town or city">
+              </div>
+            </div>
+            <div class="field-full">
+              <div class="field-group">
+                <label class="field-label" for="f-state">State<span class="req">*</span></label>
+                <select id="f-state" name="state" required>
+                  <option value="" disabled selected>Select a state</option>
+                  <option>Abia</option><option>Adamawa</option><option>Akwa Ibom</option><option>Anambra</option><option>Bauchi</option><option>Bayelsa</option><option>Benue</option><option>Borno</option><option>Cross River</option><option>Delta</option><option>Ebonyi</option><option>Edo</option><option>Ekiti</option><option>Enugu</option><option>FCT — Abuja</option><option>Gombe</option><option>Imo</option><option>Jigawa</option><option>Kaduna</option><option>Kano</option><option>Katsina</option><option>Kebbi</option><option>Kogi</option><option>Kwara</option><option>Lagos</option><option>Nasarawa</option><option>Niger</option><option>Ogun</option><option>Ondo</option><option>Osun</option><option>Oyo</option><option>Plateau</option><option>Rivers</option><option>Sokoto</option><option>Taraba</option><option>Yobe</option><option>Zamfara</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-full">
+              <div class="field-group">
+                <label class="field-label" for="f-demand">Approximate Power Demand<span class="req">*</span></label>
+                <select id="f-demand" name="power" required>
+                  <option value="" disabled selected>Select demand range</option>
+                  <option>Below 300 kW</option>
+                  <option>300 kW to 500 kW</option>
+                  <option>500 kW to 1 MW</option>
+                  <option>Above 1 MW</option>
+                </select>
+              </div>
+            </div>
+            <div class="field-full">
+              <div class="field-group">
+                <label class="field-label" for="f-phone">Phone / WhatsApp Number<span class="req">*</span></label>
+                <input type="tel" id="f-phone" name="phone" required autocomplete="tel" placeholder="+234 ...">
+              </div>
+            </div>
+            <button type="submit" class="submit-btn">
+              Register for Free Assessment
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+          <p class="privacy-note">Your details are held in strict confidence and used solely to assess your site's eligibility. We do not share your information with third parties.</p>
+        </div>
+        <div class="success-state" id="success-state">
+          <div class="success-ring">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 12l5 5L19 7" stroke="#14A882" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Registration Received</h3>
+          <p>Thank you. A member of our team will contact you within 48 hours to discuss your site's suitability. Please keep your WhatsApp available.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="band">
+  <div class="section-inner">
+    <div class="section-label">Process</div>
+    <h2 style="font-size: clamp(28px, 3vw, 42px); color:#fff; line-height:1.15;">How it works — <em style="color:var(--teal-xlt);">simply</em></h2>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-heading">We assess your site</div>
+        <div class="step-body">Clustergy conducts a free power demand analysis and confirms cluster suitability — at no cost to you.</div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-heading">We design and finance</div>
+        <div class="step-body">Clustergy finances, owns, and engineers the entire power infrastructure. Zero balance-sheet impact for the client.</div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-heading">We build and commission</div>
+        <div class="step-body">Our EPC team constructs and commissions the cluster to NERC standards. You receive a metered connection.</div>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <div class="step-heading">You pay monthly</div>
+        <div class="step-body">A fixed monthly energy invoice covering all power delivered. No surprises. No diesel. No maintenance calls.</div>
+      </div>
+      <div class="step">
+        <div class="step-number">5</div>
+        <div class="step-heading">Clustergy manages everything</div>
+        <div class="step-body">Fuel, maintenance, NERC compliance, monitoring, and fault response. Your responsibility ends at the meter.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CLUSTERGY -->
+<section class="why-band">
+  <div class="section-inner">
+    <div class="section-label">Advantages</div>
+    <h2 style="font-size: clamp(28px, 3vw, 42px); color:#fff; line-height:1.15;">What sets us <em style="color:var(--teal-xlt);">apart</em></h2>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-num">01</div>
+        <div class="card-heading">Zero capital investment required</div>
+        <div class="card-body">Clustergy finances and owns the entire infrastructure. Clients access power through a subscription — no capex, no debt, no engineering responsibility.</div>
+      </div>
+      <div class="card">
+        <div class="card-num">02</div>
+        <div class="card-heading">24/7 power, professionally guaranteed</div>
+        <div class="card-body">Every cluster is engineered with 20–30% generation redundancy. SLA credits apply if supply falls below the committed threshold.</div>
+      </div>
+      <div class="card">
+        <div class="card-num">03</div>
+        <div class="card-heading">30–45% cost reduction from day one</div>
+        <div class="card-body">Shared infrastructure, LNG economics, and a tariff that is fixed and inflation-capped for 20 years — from day one of supply.</div>
+      </div>
+      <div class="card">
+        <div class="card-num">04</div>
+        <div class="card-heading">Fully managed — end to end</div>
+        <div class="card-body">Fuel, maintenance, NERC compliance, monitoring, and fault response are all Clustergy's responsibility. Yours ends at the meter.</div>
+      </div>
+      <div class="card">
+        <div class="card-num">05</div>
+        <div class="card-heading">15 to 20-year price certainty</div>
+        <div class="card-body">An inflation-capped PPA provides long-term tariff predictability that diesel can never match — regardless of fuel market volatility.</div>
+      </div>
+      <div class="card">
+        <div class="card-num">06</div>
+        <div class="card-heading">Real-time monitoring and client portal</div>
+        <div class="card-body">Live consumption data, invoices, SLA statistics, system health indicators, and carbon metrics — all accessible through your client portal.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECTORS -->
+<section class="band">
+  <div class="section-inner">
+    <div class="section-label">Coverage</div>
+    <h2 style="font-size: clamp(28px, 3vw, 42px); color:#fff; line-height:1.15;">Sectors we <em style="color:var(--teal-xlt);">power</em></h2>
+    <div class="sectors-grid">
+      <div class="sector-card">
+        <div class="sector-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1FC99C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+        </div>
+        <div class="sector-heading">Hospitality</div>
+        <div class="sector-body">Hotels, resorts, and event complexes requiring uninterrupted, cost-controlled power for guest experience and operations.</div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F0A020" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="1"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="16"/><line x1="10" y1="14" x2="14" y2="14"/></svg>
+        </div>
+        <div class="sector-heading">Industrial Estates &amp; Manufacturing</div>
+        <div class="sector-body">Factories, processing plants, and industrial parks demanding high-availability, high-load power at predictable long-term cost.</div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1FC99C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+        </div>
+        <div class="sector-heading">Agro Processing</div>
+        <div class="sector-body">Milling, cold chain, and processing facilities that cannot afford power interruptions during time-critical production cycles.</div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7A9BB8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div class="sector-heading">Residential Estates</div>
+        <div class="sector-body">Gated communities and mixed-use developments seeking clean, subscription-based power as a premium amenity for residents.</div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#F0A020" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <div class="sector-heading">Healthcare</div>
+        <div class="sector-body">Hospitals and diagnostic centres requiring guaranteed, SLA-backed power for critical equipment, refrigeration, and life-support systems.</div>
+      </div>
+      <div class="sector-card">
+        <div class="sector-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1FC99C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        </div>
+        <div class="sector-heading">Education</div>
+        <div class="sector-body">Universities, polytechnics, and school campuses that require stable, affordable power to support learning, research, and accommodation.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT A POWER CLUSTER IS -->
+<section class="band-alt">
+  <div class="section-inner">
+    <div class="cluster-grid">
+      <div class="cluster-left">
+        <div class="section-label">Technology</div>
+        <h2>What a power <em style="color:var(--teal-xlt);">cluster</em> is</h2>
+        <p>A Clustergy power cluster is a purpose-designed generation node scaled between 400 kW and 900 kW, built to serve a defined group of 3 to 8 anchor offtakers within a compact geographic area. By aggregating demand across multiple clients, the cluster unlocks shared economics unavailable to any single facility — delivering 8–15% LNG cost reduction compared with individual captive generation, while distributing the fixed costs of infrastructure, compliance, and operations across all offtakers.</p>
+        <p>Every cluster incorporates 20–30% generation redundancy above committed peak demand. This engineering standard — not a contingency — is what underpins the 24/7 supply guarantee. Clients receive a metered connection to a managed, professional network rather than a piece of machinery they are responsible for operating and maintaining.</p>
+      </div>
+      <div class="cluster-right">
+        <div class="section-label">Specifications</div>
+        <div class="spec-list">
+          <div class="spec-item">
+            <div class="spec-dot"></div>
+            <div class="spec-content">
+              <span class="spec-name">Distributed LNG-Fired Generation</span>
+              <span class="spec-body">Modular LNG genset arrays configured for efficiency, redundancy, and NERC-compliant emissions performance.</span>
+            </div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-dot"></div>
+            <div class="spec-content">
+              <span class="spec-name">Integrated LNG Storage &amp; Fuel Supply</span>
+              <span class="spec-body">On-site cryogenic storage with managed replenishment — eliminating client-side diesel logistics entirely.</span>
+            </div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-dot"></div>
+            <div class="spec-content">
+              <span class="spec-name">Smart High-Voltage Distribution Switchgear</span>
+              <span class="spec-body">Automated HV switching for fault isolation, load balancing, and seamless failover across the cluster.</span>
+            </div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-dot"></div>
+            <div class="spec-content">
+              <span class="spec-name">Dedicated Underground Feeder Lines</span>
+              <span class="spec-body">Private underground distribution network connecting the cluster to each offtaker's intake point — independent of the public grid.</span>
+            </div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-dot"></div>
+            <div class="spec-content">
+              <span class="spec-name">Individual Precision Metering Panels</span>
+              <span class="spec-body">Dedicated smart meters at each connection point for accurate billing, tamper detection, and consumption analytics.</span>
+            </div>
+          </div>
+          <div class="spec-item">
+            <div class="spec-dot"></div>
+            <div class="spec-content">
+              <span class="spec-name">Advanced Telematics &amp; Remote Monitoring</span>
+              <span class="spec-body">SCADA-connected telematics providing live generation, fuel, load, and fault data to Clustergy's operations centre and client portal.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PPA TABLE -->
+<section class="band">
+  <div class="section-inner">
+    <div class="section-label">Agreement</div>
+    <h2 style="font-size: clamp(28px, 3vw, 42px); color:#fff; line-height:1.15;">The Power Purchase <em style="color:var(--teal-xlt);">Agreement</em></h2>
+    <table class="ppa-table">
+      <thead>
+        <tr>
+          <th>PPA Element</th>
+          <th>What It Means for You</th>
+          <th>What It Means for Clustergy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Fixed tariff with inflation cap</td>
+          <td>Your energy cost is contractually fixed and shielded from inflation for the full PPA term — providing budget certainty diesel cannot offer.</td>
+          <td>Clustergy assumes fuel price risk and must manage costs within a defined tariff ceiling, incentivising operational efficiency.</td>
+        </tr>
+        <tr>
+          <td>Zero capital investment</td>
+          <td>You make no contribution to infrastructure construction, equipment procurement, or installation costs. The PPA is your only financial commitment.</td>
+          <td>Clustergy finances, owns, and depreciates all infrastructure assets, recovering its investment through monthly energy revenues over the term.</td>
+        </tr>
+        <tr>
+          <td>24/7 supply guarantee</td>
+          <td>Power availability is contractually guaranteed with SLA credits for shortfalls — giving you enforceable recourse if supply fails to meet commitments.</td>
+          <td>Clustergy is obligated to maintain redundant generation and rapid fault response, with financial consequences for supply failures.</td>
+        </tr>
+        <tr>
+          <td>Long-term tenor — 15 to 20 years</td>
+          <td>A stable, long-term energy supply relationship with a single, professional provider — replacing the fragmented, unreliable diesel supply chain.</td>
+          <td>Revenue visibility over a 15–20 year horizon enables Clustergy to attract institutional financing and plan infrastructure investment cycles.</td>
+        </tr>
+        <tr>
+          <td>Break clauses at Year 5 and Year 10</td>
+          <td>Structured exit options at five-year intervals provide flexibility if your facility's power requirements or strategic direction changes materially.</td>
+          <td>Break clause triggers require defined notice and, where applicable, an agreed infrastructure recovery contribution to protect Clustergy's sunk capex.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- BOTTOM CTA -->
+<section>
+  <div class="bottom-cta">
+    <div class="section-label" style="justify-content:center;">Get Started</div>
+    <h2>Eliminate your diesel cost.<br>Permanently.</h2>
+    <p>Join the businesses and estates already registering for Nigeria's first professionally managed off-grid power clusters. Assessment is free and without obligation.</p>
+    <a href="#register" class="cta-btn">
+      Register Your Site
+      <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT INFO SECTION -->
+<section class="contact-info-section">
+  <div class="contact-info-wrapper">
+    <div class="contact-item">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#A8D5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+      </div>
+      <span>89 University Road, Use Offot, Uyo, Akwa Ibom State</span>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#A8D5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+      </div>
+      <a href="tel:+234 7037184144">+234 7037184144</a>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#A8D5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="4" width="20" height="16" rx="2"/>
+          <path d="M22 4l-10 8L2 4"/>
+          <circle cx="12" cy="11" r="1" fill="#A8D5A2" stroke="none"/>
+          <path d="M8 15h8" stroke="#A8D5A2" stroke-width="1"/>
+        </svg>
+      </div>
+      <a href="mailto:projects@clustergy.com">projects@clustergy.com</a>
+    </div>
+    <div class="contact-item">
+      <div class="contact-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#A8D5A2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <path d="M2 12h20"/>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+        </svg>
+      </div>
+      <a href="https://www.clustergy.com" target="_blank" rel="noopener">www.clustergy.com</a>
+    </div>
+  </div>
+</section>
+
+
+<script>
+(function() {
+  var form = document.getElementById('reg-form');
+  var formBody = document.getElementById('form-body');
+  var successState = document.getElementById('success-state');
+  var fields = ['f-name','f-company','f-location','f-town','f-state','f-demand','f-phone'];
+
+  fields.forEach(function(id) {
+    var el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('input', function() {
+        el.classList.remove('error');
+      });
+      el.addEventListener('change', function() {
+        el.classList.remove('error');
+      });
+    }
+  });
+
+  form.addEventListener('submit', function(e) {
+    var firstInvalid = null;
+    var valid = true;
+
+    fields.forEach(function(id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      var val = el.value.trim();
+      if (!val) {
+        el.classList.add('error');
+        if (!firstInvalid) firstInvalid = el;
+        valid = false;
+      } else {
+        el.classList.remove('error');
+      }
+    });
+
+    if (!valid) {
+      e.preventDefault();
+      firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+
+    // Form is valid — let it submit to Web3Forms naturally
+    // Show success state while form submits
+    form.style.display = 'none';
+    document.querySelector('.privacy-note') && (document.querySelector('.privacy-note').style.display = 'none');
+    successState.style.display = 'block';
+    document.getElementById('register').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  // Smooth scroll for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+    a.addEventListener('click', function(e) {
+      var target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
